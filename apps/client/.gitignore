@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Vite build output and cache
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+
+# Yarn
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions

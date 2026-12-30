@@ -1,0 +1,21 @@
+# Mix build output and dependencies
+/_build/
+/deps/
+
+# Test coverage and generated docs
+/cover/
+/doc/
+
+# Crash dumps and package archives
+erl_crash.dump
+*.ez
+gossip-*.tar
+
+# Elixir tooling
+/.fetch
+/.elixir_ls/
+
+# Phoenix generated assets
+/priv/static/assets/
+/priv/static/cache_manifest.json
+/assets/node_modules/
