@@ -1,0 +1,17 @@
+http://localhost {
+  # Fastify Backend (handle_path strips /api, so /api/example -> /example)
+  handle_path /api/* {
+    reverse_proxy api:3000
+  }
+
+  # Elixir Socket
+  handle /socket/* {
+    reverse_proxy chat:4000
+  }
+
+  # React SPA
+  handle {
+    reverse_proxy web:5173 
+  }
+
+}
