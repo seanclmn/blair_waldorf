@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import type { TestContext } from 'node:test'
 import helper from 'fastify-cli/helper.js'
 
-const AppPath = join(__dirname, '..', 'src', 'app.ts')
+const AppPath = join(import.meta.dirname, '..', 'src', 'app.ts')
 
 // Fill in this config with all the configurations
 // needed for testing the application

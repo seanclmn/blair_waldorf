@@ -2,6 +2,23 @@ name: blair_waldorf
 
 services:
 
+  minio:
+    image: minio/minio:latest
+    ports:
+      - "9000:9000" # S3 API port
+      - "9001:9001" # web console ui
+    environment:
+      MINIO_ROOT_USER: ${MINIO_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_PASSWORD}
+    volumes:
+      - ./minio_data:/data
+    command: server /data --console-address ":9001"
+    healthcheck:
+      test: ["executable", "arg"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
   caddy:
     image: caddy:latest
     ports:
@@ -39,3 +56,5 @@ services:
 
 volumes:
   postgres_data:
+  minio_data:
+  

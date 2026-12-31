@@ -280,6 +280,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@fastify/type-provider-typebox@npm:^6.3.1":
+  version: 6.3.1
+  resolution: "@fastify/type-provider-typebox@npm:6.3.1"
+  peerDependencies:
+    ajv-formats: ^3.0.1
+    typebox: ^1.1.14
+  checksum: 10c0/89296bd305075df2c8ea261a2f26af3e54bc7dc0e2e20215bbcfa60f5a7ca00642067e5f19c762a4d3ee0cbeb2ae9b08400f5663807d19b38a28f05669f7320c
+  languageName: node
+  linkType: hard
+
 "@fastify/websocket@npm:^11.3.8":
   version: 11.3.8
   resolution: "@fastify/websocket@npm:11.3.8"
@@ -578,6 +588,7 @@ __metadata:
     "@fastify/autoload": "npm:^6.0.0"
     "@fastify/postgres": "npm:^6.1.3"
     "@fastify/sensible": "npm:^6.0.0"
+    "@fastify/type-provider-typebox": "npm:^6.3.1"
     "@fastify/websocket": "npm:^11.3.8"
     "@types/node": "npm:^26.6.12"
     "@types/pg": "npm:^8"
@@ -589,6 +600,7 @@ __metadata:
     node-pg-migrate: "npm:^9.0.1"
     pg: "npm:^8.23.1"
     tsx: "npm:^4.23.16"
+    typebox: "npm:^1.4.13"
     typescript: "npm:^7.1.2"
   languageName: unknown
   linkType: soft
@@ -2210,6 +2222,13 @@ __metadata:
     media-typer: "npm:^1.1.0"
     mime-types: "npm:^3.0.0"
   checksum: 10c0/a6018f8f509de48f2c7429305e3a920e73b374fa93127dd0877ae1c2df65a5d33907caac8afb0c37a9b9fc7c49f29e3f55d668963dc845d966930b667c07f50e
+  languageName: node
+  linkType: hard
+
+"typebox@npm:^1.4.13":
+  version: 1.4.13
+  resolution: "typebox@npm:1.4.13"
+  checksum: 10c0/025310cdc1de80fe9e077d7b4f8ab86d1ff67e4d3da5145ed25ba6bab3b9799abf25389758e1c8f895bde1a0910d3468b152f0b1bac40ed10df92918e47779ed
   languageName: node
   linkType: hard
 

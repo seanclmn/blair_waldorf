@@ -1,5 +1,6 @@
 import { join } from 'node:path'
 import AutoLoad, { type AutoloadPluginOptions } from '@fastify/autoload'
+import postgres from '@fastify/postgres'
 import type { FastifyPluginAsync, FastifyServerOptions } from 'fastify'
 
 export interface AppOptions extends FastifyServerOptions, Partial<AutoloadPluginOptions> { }
@@ -16,19 +17,19 @@ const app: FastifyPluginAsync<AppOptions> = async (fastify, opts): Promise<void>
   // those should be support plugins that are reused
   // through your application
   void fastify.register(AutoLoad, {
-    dir: join(__dirname, 'plugins'),
+    dir: join(import.meta.dirname, 'plugins'),
     options: opts
   })
 
   // This loads all plugins defined in routes
   // define your routes in one of these
   void fastify.register(AutoLoad, {
-    dir: join(__dirname, 'routes'),
+    dir: join(import.meta.dirname, 'routes'),
     options: opts
   })
 
   // fastify/postgres
-  void fastify.register(require('@fastify/postgres'), {
+  void fastify.register(postgres, {
     connectionString: process.env.DATABASE_URL
   })
 }
